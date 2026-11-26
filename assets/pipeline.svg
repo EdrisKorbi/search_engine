@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="200" viewBox="0 0 1200 200" role="img" aria-label="Search pipeline">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#4f46e5"/>
+      <stop offset="1" stop-color="#06b6d4"/>
+    </linearGradient>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto">
+      <path d="M0 0 L10 5 L0 10 z" fill="#64748b"/>
+    </marker>
+  </defs>
+  <rect width="1200" height="200" rx="16" fill="#0f172a"/>
+
+  <g font-family="Segoe UI, Helvetica, Arial, sans-serif" text-anchor="middle">
+    <g>
+      <rect x="30" y="50" width="190" height="100" rx="14" fill="url(#g)"/>
+      <text x="125" y="95" font-size="22" font-weight="700" fill="#fff">Corpus</text>
+      <text x="125" y="123" font-size="15" fill="#fff" fill-opacity="0.9">12 .txt documents</text>
+    </g>
+    <g>
+      <rect x="260" y="50" width="190" height="100" rx="14" fill="url(#g)"/>
+      <text x="355" y="95" font-size="22" font-weight="700" fill="#fff">Preprocessing</text>
+      <text x="355" y="123" font-size="15" fill="#fff" fill-opacity="0.9">tokens, stop words, stems</text>
+    </g>
+    <g>
+      <rect x="490" y="50" width="190" height="100" rx="14" fill="url(#g)"/>
+      <text x="585" y="95" font-size="22" font-weight="700" fill="#fff">Indexing</text>
+      <text x="585" y="123" font-size="15" fill="#fff" fill-opacity="0.9">TF-IDF + inverted index</text>
+    </g>
+    <g>
+      <rect x="720" y="50" width="190" height="100" rx="14" fill="url(#g)"/>
+      <text x="815" y="95" font-size="22" font-weight="700" fill="#fff">Retrieval</text>
+      <text x="815" y="123" font-size="15" fill="#fff" fill-opacity="0.9">cosine / AND / OR</text>
+    </g>
+    <g>
+      <rect x="950" y="50" width="220" height="100" rx="14" fill="url(#g)"/>
+      <text x="1060" y="95" font-size="22" font-weight="700" fill="#fff">Results</text>
+      <text x="1060" y="123" font-size="15" fill="#fff" fill-opacity="0.9">ranked cards in Streamlit</text>
+    </g>
+  </g>
+
+  <g stroke="#64748b" stroke-width="3" marker-end="url(#arrow)">
+    <line x1="222" y1="100" x2="256" y2="100"/>
+    <line x1="452" y1="100" x2="486" y2="100"/>
+    <line x1="682" y1="100" x2="716" y2="100"/>
+    <line x1="912" y1="100" x2="946" y2="100"/>
+  </g>
+</svg>
