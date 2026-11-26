@@ -1,0 +1,14 @@
+Source: Wikipedia (CC BY-SA 4.0)
+
+ai_introduction.txt -> https://en.wikipedia.org/wiki/Artificial_intelligence
+machine_learning.txt -> https://en.wikipedia.org/wiki/Machine_learning
+deep_learning.txt -> https://en.wikipedia.org/wiki/Deep_learning
+neural_networks.txt -> https://en.wikipedia.org/wiki/Artificial_neural_network
+ai_healthcare.txt -> https://en.wikipedia.org/wiki/Artificial_intelligence_in_healthcare
+ai_education.txt -> https://en.wikipedia.org/wiki/Artificial_intelligence_in_education
+ai_finance.txt -> https://en.wikipedia.org/wiki/Artificial_intelligence_in_finance
+autonomous_vehicles.txt -> https://en.wikipedia.org/wiki/Self-driving_car
+natural_language_processing.txt -> https://en.wikipedia.org/wiki/Natural_language_processing
+computer_vision.txt -> https://en.wikipedia.org/wiki/Computer_vision
+ai_ethics.txt -> https://en.wikipedia.org/wiki/Ethics_of_artificial_intelligence
+ai_future_jobs.txt -> https://en.wikipedia.org/wiki/Workplace_impact_of_artificial_intelligence

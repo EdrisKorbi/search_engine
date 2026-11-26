@@ -1,0 +1,3 @@
+Artificial intelligence in healthcare
+
+Artificial intelligence in healthcare refers to the application of artificial intelligence (AI) to medical and healthcare data in areas including disease diagnosis, treatment planning, patient monitoring, drug development, and clinical decision support systems. The use of AI in healthcare has also raised ethical, technical, and regulatory concerns, including related to issues such as data privacy, automation of jobs, and amplifying already existing algorithmic bias. Studies have also examined concerns among patients, health professionals, and the public about trust and empathy in care involving AI.
